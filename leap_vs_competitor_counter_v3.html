@@ -1,0 +1,182 @@
+
+<!-- saved from url=(0072)file:///Users/kimberlyheald/Downloads/leap_vs_competitor_counter_v3.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:transparent;padding:16px 0}
+h2.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.stage{max-width:680px;margin:0 auto}
+.header{text-align:center;margin-bottom:16px}
+.header .title{font-size:20px;font-weight:500;color:var(--color-text-primary);line-height:1.4}
+.header .sub{font-size:13px;color:var(--color-text-secondary);margin-top:6px}
+.baseline{background:#FAEEDA;border:0.5px solid #BA7517;border-radius:var(--border-radius-lg);padding:14px 18px;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.baseline .b-left{display:flex;align-items:center;gap:10px}
+.baseline .b-icon{color:#854F0B;font-size:20px}
+.baseline .b-label{font-size:13px;color:#633806;line-height:1.4}
+.baseline .b-label strong{font-size:14px;font-weight:500;color:#412402;display:block;margin-bottom:1px}
+.baseline .b-val{font-size:26px;font-weight:500;color:#412402;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.col{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:18px 16px;position:relative;overflow:hidden}
+.col.leap{border-color:#0F6E56}
+.col.comp{border-color:#A32D2D}
+.col-head{font-size:14px;font-weight:500;margin-bottom:14px;display:flex;align-items:center;gap:6px}
+.col-head.leap{color:#0F6E56}
+.col-head.comp{color:#A32D2D}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:6px 0;border-bottom:0.5px solid var(--color-border-tertiary);gap:8px}
+.row:last-child{border-bottom:none}
+.row .lbl{font-size:12px;color:var(--color-text-secondary);flex:1}
+.row .val{font-size:14px;font-weight:500;color:var(--color-text-primary);text-align:right;min-width:80px;font-variant-numeric:tabular-nums}
+.row .val.green{color:#0F6E56}
+.row .val.red{color:#A32D2D}
+.row .val.blue{color:#185FA5}
+.row .val.orange{color:#854F0B}
+.divrow{border-top:0.5px solid var(--color-border-secondary);margin:4px 0;height:0}
+.result-card{border-radius:var(--border-radius-lg);padding:16px 18px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
+.result-card.leap{background:#E1F5EE;border:0.5px solid #0F6E56}
+.result-card.comp{background:#FCEBEB;border:0.5px solid #A32D2D}
+.result-card .rc-lbl{font-size:13px;font-weight:500}
+.result-card.leap .rc-lbl{color:#085041}
+.result-card.comp .rc-lbl{color:#791F1F}
+.result-card .rc-val{font-size:26px;font-weight:500;font-variant-numeric:tabular-nums}
+.result-card.leap .rc-val{color:#085041}
+.result-card.comp .rc-val{color:#791F1F}
+.verdict{background:var(--color-background-secondary);border-radius:var(--border-radius-lg);padding:16px 18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.verdict .v-lbl{font-size:13px;color:var(--color-text-secondary)}
+.verdict .v-val{font-size:22px;font-weight:500;color:#0F6E56;font-variant-numeric:tabular-nums}
+.hidden-badge{position:absolute;top:10px;right:10px;background:#FCEBEB;color:#791F1F;font-size:10px;padding:2px 8px;border-radius:20px;border:0.5px solid #A32D2D}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ctrl button{height:32px;padding:0 14px;font-size:13px}
+.note{font-size:12px;color:var(--color-text-secondary);margin-top:12px;text-align:center}
+</style>
+
+</head><body><h2 class="sr-only">Counter roll-up comparing Leap Health versus competitor — plan currently pays $654,529, same drug, two models, two outcomes.</h2>
+
+<div class="stage">
+  <div class="header">
+    <div class="title">Same drug. Two financial models. Two very different outcomes.</div>
+  </div>
+
+  <div class="baseline">
+    <div class="b-left">
+      <i class="ti ti-alert-circle b-icon" aria-hidden="true"></i>
+      <div class="b-label">
+        <strong>Your plan is currently paying this today</strong>
+        24 doses per year &nbsp;·&nbsp; both vendors source at $7,500/dose
+      </div>
+    </div>
+    <div class="b-val">$654,529</div>
+  </div>
+
+  <div class="cols">
+    <div class="col leap">
+      <div class="col-head leap"><i class="ti ti-receipt" aria-hidden="true"></i> Leap Health</div>
+      <div class="row"><span class="lbl">Drug acquisition (×24)</span><span class="val" id="l-acq">$180,000</span></div>
+      <div class="row"><span class="lbl">Flat service fee (×24)</span><span class="val blue" id="l-fee">$36,000</span></div>
+      <div class="divrow"></div>
+      <div class="row"><span class="lbl">Plan billed</span><span class="val green" id="l-bill">$216,000</span></div>
+      <div class="row"><span class="lbl">Leap earns</span><span class="val blue" id="l-earns">$36,000</span></div>
+    </div>
+    <div class="col comp">
+      <div class="hidden-badge"><i class="ti ti-eye-off" aria-hidden="true"></i> hidden</div>
+      <div class="col-head comp"><i class="ti ti-alert-triangle" aria-hidden="true"></i> Competitor</div>
+      <div class="row"><span class="lbl">Drug acquisition (×24)</span><span class="val" id="c-acq">$180,000</span></div>
+      <div class="row"><span class="lbl">Billed to plan (×24)</span><span class="val" id="c-bill">$432,000</span></div>
+      <div class="divrow"></div>
+      <div class="row"><span class="lbl">Hidden spread kept</span><span class="val red" id="c-spread">$252,000</span></div>
+      <div class="row"><span class="lbl">Employer "sees" in savings</span><span class="val orange" id="c-saves">$222,529</span></div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="result-card leap">
+      <div>
+        <div class="rc-lbl">Outcome 1 — Leap</div>
+        <div style="font-size:11px;color:#0F6E56;margin-top:2px">full savings back to employer</div>
+      </div>
+      <div class="rc-val" id="l-saves">$438,529</div>
+    </div>
+    <div class="result-card comp">
+      <div>
+        <div class="rc-lbl">Outcome 2 — Competitor</div>
+        <div style="font-size:11px;color:#791F1F;margin-top:2px">employer sees this, misses the spread</div>
+      </div>
+      <div class="rc-val" id="c-sees">$222,529</div>
+    </div>
+  </div>
+
+  <div class="verdict">
+    <div class="v-lbl">Leap puts more back in the plan by</div>
+    <div class="v-val" id="v-diff">$216,000 more</div>
+  </div>
+
+  <div class="ctrl">
+    <button onclick="startAnim()"><i class="ti ti-player-play" aria-hidden="true"></i> Replay</button>
+    <span style="font-size:12px;color:var(--color-text-secondary)">Speed</span>
+    <input type="range" id="spd" min="1" max="3" step="1" value="2" style="width:72px">
+    <span id="spdlbl" style="font-size:12px;color:var(--color-text-secondary)">normal</span>
+  </div>
+  <div class="note">One member. One drug. One year.</div>
+</div>
+
+<script>
+document.getElementById('spd').addEventListener('input',function(){
+  document.getElementById('spdlbl').textContent=['slow','normal','fast'][this.value-1];
+});
+
+const ACQ_YR   = 180000;
+const FEE_YR   = 36000;
+const L_BILL   = 216000;
+const L_EARNS  = 36000;
+const L_SAVES  = 438529;
+const C_BILL   = 432000;
+const C_SPREAD = 252000;
+const C_SEES   = 222529;
+const DIFF     = L_SAVES - C_SEES;
+
+function fmt(n){ return '$'+Math.round(n).toLocaleString(); }
+
+function animCount(elId, target, duration, delay){
+  const el=document.getElementById(elId);
+  if(!el) return;
+  const start=performance.now()+delay;
+  function ease(t){ return t<0.5?2*t*t:(4-2*t)*t-1; }
+  function step(now){
+    if(now<start){ requestAnimationFrame(step); return; }
+    const p=Math.min((now-start)/duration,1);
+    el.textContent=fmt(Math.round(ease(p)*target));
+    if(p<1) requestAnimationFrame(step);
+    else el.textContent=fmt(target);
+  }
+  requestAnimationFrame(step);
+}
+
+function startAnim(){
+  const spd=parseInt(document.getElementById('spd').value);
+  const dur=[2200,1400,700][spd-1];
+  const gap=[400,250,120][spd-1];
+
+  ['l-acq','l-fee','c-acq','l-bill','l-earns','c-bill','c-spread','c-saves','l-saves','c-sees','v-diff']
+    .forEach(id=>{ const el=document.getElementById(id); if(el) el.textContent='$0'; });
+
+  [
+    {id:'l-acq',    val:ACQ_YR,   delay:0},
+    {id:'c-acq',    val:ACQ_YR,   delay:0},
+    {id:'l-fee',    val:FEE_YR,   delay:gap},
+    {id:'c-bill',   val:C_BILL,   delay:gap},
+    {id:'l-bill',   val:L_BILL,   delay:gap*2},
+    {id:'l-earns',  val:L_EARNS,  delay:gap*2},
+    {id:'c-spread', val:C_SPREAD, delay:gap*3},
+    {id:'c-saves',  val:C_SEES,   delay:gap*3},
+    {id:'l-saves',  val:L_SAVES,  delay:gap*4.5},
+    {id:'c-sees',   val:C_SEES,   delay:gap*4.5},
+    {id:'v-diff',   val:DIFF,     delay:gap*6},
+  ].forEach(t=>animCount(t.id, t.val, dur, t.delay));
+
+  setTimeout(()=>{
+    const el=document.getElementById('v-diff');
+    if(el) el.textContent=fmt(DIFF)+' more';
+  }, dur+gap*6+60);
+}
+
+window.addEventListener('load',()=>setTimeout(startAnim,400));
+</script>
+</body></html>
